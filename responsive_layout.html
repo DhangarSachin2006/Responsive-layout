@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- CRITICAL: The viewport meta tag is essential for responsive design -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Query Demo</title>
+    <style>
+        /* Base Styles */
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        /* Shared Section Styles */
+        header, main, footer {
+            padding: 20px;
+            text-align: center;
+            border-bottom: 1px solid #ccc;
+        }
+
+        /* Default Header Style (Desktop/Tablet) */
+        header {
+            background-color: #3b82f6; /* Default Blue Gray */
+            color: white;
+            font-size: 1.5rem;
+            transition: background-color 0.3s ease; /* Smooth transition for color change */
+        }
+
+        main {
+            flex-grow: 1; /* Makes the main content section take up all available space */
+            background-color: white;
+            padding: 40px 20px;
+            font-size: 1.1rem;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            font-size: 0.9rem;
+        }
+
+        /* ---------------------------------------------------------------------- */
+        /* MEDIA QUERY: Changes the Header style for smaller screens */
+        /* ---------------------------------------------------------------------- */
+
+        @media (max-width: 600px) {
+            /* This style block only applies when the viewport width is 600 pixels or less */
+            header {
+                background-color: #ef4444; /* Red background on small screens */
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        Responsive Header
+        <!-- Check the background color: It's RED when less than 600px wide. -->
+    </header>
+
+    <main>
+        <h2>Main Content Section</h2>
+        <p>Resize the browser window (or use Dev Tools responsive view) to see the header color change.</p>
+        <p>The header color is set to Red when the screen width is 600px or less.</p>
+    </main>
+
+    <footer>
+        &copy; 2025 Simple Layout | Footer Content
+    </footer>
+
+</body>
+</html>
